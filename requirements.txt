@@ -139,7 +139,7 @@ langgraph==1.1.4
     # via
     #   dental-inventory-agent
     #   langchain
-langgraph-checkpoint==4.0.1
+langgraph-checkpoint==4.1.1
     # via
     #   langgraph
     #   langgraph-prebuilt
